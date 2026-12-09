@@ -1,0 +1,150 @@
+/* ---------- Colours aur basic settings ---------- */
+:root {
+  --main-color: #4f46e5;
+  --dark-color: #1f2937;
+  --light-bg: #f3f4f6;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: var(--dark-color);
+  background-color: var(--light-bg);
+  margin: 0;
+}
+
+/* ---------- Header aur menu ---------- */
+header {
+  background-color: var(--main-color);
+  color: var(--white);
+  text-align: center;
+  padding: 30px 20px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0 0;
+}
+
+nav li {
+  display: inline-block;
+  margin: 0 10px;
+}
+
+nav a {
+  color: var(--white);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Main content ---------- */
+main {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+section,
+aside {
+  background-color: var(--white);
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+h2 {
+  color: var(--main-color);
+  margin-top: 0;
+}
+
+/* ---------- Photo ---------- */
+figure {
+  text-align: center;
+  margin: 0 0 20px;
+}
+
+figure img {
+  border-radius: 50%;
+  border: 4px solid var(--main-color);
+}
+
+figcaption {
+  font-size: 0.9rem;
+  color: gray;
+}
+
+/* ---------- Table ---------- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  border: 1px solid #d1d5db;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background-color: var(--main-color);
+  color: var(--white);
+}
+
+/* ---------- Form ---------- */
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid var(--main-color);
+}
+
+button {
+  background-color: var(--main-color);
+  color: var(--white);
+  border: none;
+  padding: 10px 24px;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #3730a3;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  background-color: var(--dark-color);
+  color: var(--white);
+  text-align: center;
+  padding: 20px;
+}
+
+footer a {
+  color: #a5b4fc;
+}
